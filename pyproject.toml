@@ -19,7 +19,7 @@ dependencies = [
     "python-telegram-bot>=22.8",
     "discord.py>=2.7.1",
     "pydantic-settings>=2.16.3",
-    "openai>=3.57.0",
+    "openai>=3.60.0",
     "loguru>=0.8.0",
     "aiohttp>=3.14.5",
 ]
@@ -30,13 +30,13 @@ fcc-init = "cli.entrypoints:init"
 
 [project.optional-dependencies]
 voice = [
-    "grpcio>=1.85.3",
-    "grpcio-tools>=1.85.3",
+    "grpcio>=1.85.4",
+    "grpcio-tools>=1.85.4",
     "nvidia-riva-client>=2.27.0",
 ]
 voice_local = [
     "torch>=2.14.1",
-    "transformers>=5.23.0",
+    "transformers>=5.24.1",
     "accelerate>=1.16.0",
     "librosa>=1.0.1",
 ]
@@ -60,7 +60,7 @@ dev = [
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "ty>=0.0.107",
+    "ty>=0.0.112",
     "ruff>=0.17.6",
     "pytest-xdist>=3.8.0",
 ]
