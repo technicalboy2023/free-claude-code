@@ -9,7 +9,7 @@ description = "Middleware between Claude Code CLI (Anthropic API) and NVIDIA NIM
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi[standard]>=0.167.0",
+    "fastapi[standard]>=0.168.3",
     "uvicorn>=0.58.0",
     "httpx[socks]>=0.28.1",
     "markdown-it-py>=4.4.0",
